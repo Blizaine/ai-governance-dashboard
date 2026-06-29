@@ -1,0 +1,20 @@
+{
+  "name": "ai-governance-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI Governance & Legal Policy Assessment Tool — a multi-step questionnaire and risk-prioritisation tool that auto-generates a corporate AI governance framework and policy document.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.0.0"
+  }
+}
